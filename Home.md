@@ -3,6 +3,7 @@ This project use SRworks SDK to demonstrate 3 AR games, developer can save time 
 
 # Category
 ### There are 3 categories for coding structure.
+![123test]([[[[https://github.com/DoDoFishSRWorksDemo/master/wikiimage/AR_render_flow20190215.png|alt=octocat]])
 ![category](/uploads/6f7cd54760f2c6e7dfb6e6f3fb669c81/category.jpg)
 1.  __GameManager__: handle the game state & logic.
 >  
