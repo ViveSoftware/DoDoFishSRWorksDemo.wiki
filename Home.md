@@ -36,14 +36,10 @@ When scanning real environment to 3D mesh, there are always produce unsmooth edg
 
 1. __Shadows on real object__:
 There already a simple shadow method provides in SRWorks, It calling the unity’s shader function SHADOW_ATTENUATION to get the shadow intensity, but the shadow perform is not good, and not easy fine tune individually, so, I made a shadow system to render virtual object’s shadow and control how quality to render on scanned real objects.
-
->![shadow1](https://github.com/ViveSoftware/DoDoFishSRWorksDemo/blob/master/wikiimage/shadow1.jpg)
->
->We can fine tune parameter to make approximately ambient occlusion on real object
->
->![shadow2](https://github.com/ViveSoftware/DoDoFishSRWorksDemo/blob/master/wikiimage/shadow2.jpg)
->
->More intensity on floor, not intensity while leaving floor, shadow can improve the feeling of object is really on the floor.
+![shadow1](https://github.com/ViveSoftware/DoDoFishSRWorksDemo/blob/master/wikiimage/shadow1.jpg)
+We can fine tune parameter to make approximately ambient occlusion on real object
+![shadow2](https://github.com/ViveSoftware/DoDoFishSRWorksDemo/blob/master/wikiimage/shadow2.jpg)  
+More intensity on floor, not intensity while leaving floor, shadow can improve the feeling of object is really on the floor.
 
 1. __Point & Spot lights on real object__: 
 There doesn’t a function is easy to call for lighting in unity shader (SRWorks only provides simple shadow calculation), so I made a simple deferred lighting system to light up the real objects, It will break the unity’s lighting limitation (unlimited light amount) and can adjust lighting parameter only for MR visualization, thus unity lights can interact with VR & Real object.          
