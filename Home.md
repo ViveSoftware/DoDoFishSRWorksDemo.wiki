@@ -2,7 +2,7 @@
 This project use SRworks SDK to demonstrate 3 AR games, developer can save time by learning from this demo to make AR illusion and interaction.
 
 # Category
-### There are 3 category for functions
+### There are 3 functional categories
 ![category](/uploads/6f7cd54760f2c6e7dfb6e6f3fb669c81/category.jpg)
 1.  __GameManager__: handle the game state & logic.
 >  
