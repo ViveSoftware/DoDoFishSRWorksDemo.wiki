@@ -5,7 +5,7 @@ This project use SRworks SDK to demonstrate 3 AR games, developer can save time 
 ### There are 3 categories for coding structure.
 ![category](https://github.com/ViveSoftware/DoDoFishSRWorksDemo/blob/master/wikiimage/category.jpg)
 1.  __GameManager__: handle the game state & logic.
->  
+.    
 ![gamestate](https://github.com/ViveSoftware/DoDoFishSRWorksDemo/blob/master/wikiimage/gamestate.jpg)
 1. __ARRender__: handle the render works.
 1. __ReconstructManager__: handle the SRWorks reconstruct operation.
@@ -36,11 +36,11 @@ When scanning real environment to 3D mesh, there are always produce unsmooth edg
 
 1. __Shadows on real object__:
 There already a simple shadow method provides in SRWorks, It calling the unity’s shader function SHADOW_ATTENUATION to get the shadow intensity, but the shadow perform is not good, and not easy fine tune individually, so, I made a shadow system to render virtual object’s shadow and control how quality to render on scanned real objects.   
-|   
+.  
 ![shadow1](https://github.com/ViveSoftware/DoDoFishSRWorksDemo/blob/master/wikiimage/shadow1.jpg)  
 We can fine tune parameter to make approximately ambient occlusion on real object    
-|    
-|   
+.   
+.  
 ![shadow2](https://github.com/ViveSoftware/DoDoFishSRWorksDemo/blob/master/wikiimage/shadow2.jpg)  
 Add intensity while closing floor, less intensity while leaving floor, shadow can improve the feeling of object is really on the floor.
 
